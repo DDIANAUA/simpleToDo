@@ -80,7 +80,7 @@ function getNoteTemplate(item, index) {
 						<img src="./img/done.svg" alt="done" />
 					</button>
 					<button type="button" class="list-note__button" data-noteindex="${index}" data-type="trash">
-						<img src="/img/trash.svg" alt="trash" />
+						<img src="./img/trash.svg" alt="trash" />
 					</button>
 				</div>
 			</li>`;
